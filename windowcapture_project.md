@@ -20,6 +20,13 @@ WindowCapture/
 - DirectX 11 SDK
 - Required libraries: `d3d11.lib`, `dxgi.lib`, `d3dcompiler.lib`
 
+## Visual Studio Project Setup
+
+1. Create a new C++ Console Application project
+2. Go to **Project Properties** → **C/C++** → **General**
+3. In **Additional Include Directories**, add: `$(ProjectDir)gfx;%(AdditionalIncludeDirectories)`
+4. Add the required library dependencies in **Linker** → **Input** → **Additional Dependencies**
+
 ## Features
 
 - **DPI Awareness**: Per-monitor V2 when available
